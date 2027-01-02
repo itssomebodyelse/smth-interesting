@@ -1,0 +1,126 @@
+entry_id,protein_name,species,uniprot_id,prion_domain,length,n_regions,covered_residues,covered_fraction,has_mutations,group
+AP00055,Nup100,Saccharomyces cerevisiae,Q02629,True,959,1,101,0.105,False,Q02629
+AP00054,New1,Saccharomyces cerevisiae,Q08972,True,1196,1,153,0.128,False,Q08972
+AP00057,Tia1,Mus musculus,P52912,True,386,1,97,0.251,False,P52912
+AP00056,Lsm4,Saccharomyces cerevisiae,P40070,True,187,1,97,0.519,False,P40070
+AP00051,Egg envelope protein ZP2,Danio rerio,Q9PWC8,False,405,2,13,0.032,False,Q9PWC8
+AP00050,Zona pellucida sperm-binding protein 1,Homo sapiens,P60852,False,528,2,13,0.025,False,P60852
+AP00053,Mot3,Saccharomyces cerevisiae,P54785,True,490,1,151,0.308,False,P54785
+AP00052,Mod5,Saccharomyces cerevisiae,P07884,False,428,1,9,0.021,False,P07884
+AP00059,"Neuronal cytoplasmic polyadenylation element-binding protein, CPEB Isoform-1",Aplysia californica,Q967R6,True,687,1,128,0.186,False,Q967R6
+AP00058,Nab3,Saccharomyces cerevisiae,P38996,True,802,1,134,0.167,False,P38996
+AP00114,Miraculin-like protein,Murraya koenigii,D2YW43,False,190,0,0,0.0,False,D2YW43
+AP00115,"Leukocyte cell-derived chemotaxin 2, LECT2",Homo sapiens,O14960,False,133,0,0,0.0,False,O14960
+AP00116,DewA class I hydrophobin,Aspergillus nidulans,P52750,False,117,0,0,0.0,False,P52750
+AP00117,Pub1,Saccharomyces cerevisiae,P32588,True,452,0,0,0.0,False,P32588
+AP00110,"Amyloid lambda 6 light chain variable region PIP, 6aJL2, mutant",Homo sapiens,Q96JD1,False,112,0,0,0.0,False,Q96JD1
+AP00111,Amyloid lambda 6 light chain IGLV6-57,Homo sapiens,A0A075B6I2,False,129,0,0,0.0,False,A0A075B6I2
+AP00112,Spore coat-associated protein N TasA,Bacillus subtilis,P54507,False,234,0,0,0.0,False,P54507
+AP00113,HNRPDL,Homo sapiens,O14979,True,420,0,0,0.0,False,O14979
+AP00118,Meiotic activator Rim4,Saccharomyces cerevisiae,P38741,True,713,0,0,0.0,False,P38741
+AP00119,fapC,Pseudomonas sp. UK4,C4IN70,False,226,0,0,0.0,False,C4IN70
+AP00042,Monomeric EAS class I hydrophobin,Neurospora crassa,Q04571,False,82,1,7,0.085,False,Q04571
+AP00043,Rnq1p,Saccharomyces cerevisiae,P25367,True,405,1,253,0.625,False,P25367
+AP00040,Microcin E492,Klebsiella pneumoniae,Q9Z4N4,False,84,1,10,0.119,False,Q9Z4N4
+AP00041,Glucagon,Homo sapiens,P01275,False,29,1,10,0.345,False,P01275
+AP00046,Chorion class A protein PC292,Antheraea polyphemus,P02846,False,119,1,49,0.412,False,P02846
+AP00047,Ice-structuring protein A,Pseudopleuronectes americanus,P04002,False,37,1,37,1.0,False,P04002
+AP00044,Cyc8,Saccharomyces cerevisiae,P14922,True,966,1,216,0.224,False,P14922
+AP00045,Swi1,Saccharomyces cerevisiae,P09547,True,1314,1,37,0.028,False,P09547
+AP00048,Fibrinogen alpha chain,Homo sapiens,P02671,False,847,1,13,0.015,False,P02671
+AP00049,Nucleophosmin,Homo sapiens,P06748,False,294,1,14,0.048,False,P06748
+AP00121,"Single major sheath protein, MspA",Methanosaeta thermophila PT,A0B829,False,575,0,0,0.0,False,A0B829
+AP00120,fapB,Pseudomonas sp. UK4,C4IN69,False,164,0,0,0.0,False,C4IN69
+AP00123,S100A9,Homo sapiens,P06702,False,114,0,0,0.0,False,P06702
+AP00122,S100A8,Homo sapiens,P05109,False,93,0,0,0.0,False,P05109
+AP00037,Minor curlin subunit CSgB,Escherichia coli K12,P0ABK7,False,130,5,107,0.823,False,P0ABK7
+AP00036,Major curlin subunit CsgA,Escherichia coli K12,P28307,False,131,5,109,0.832,False,P28307
+AP00035,Phosphatidylinositol 3-kinase regulatory subunit alpha SH3 domain,Bos taurus,P23727,False,724,1,6,0.008,False,P23727
+AP00034,Het-s,Podospora anserina,Q03689,True,289,1,72,0.249,False,Q03689
+AP00033,Ure2p,Saccharomyces cerevisiae,P23202,True,353,1,88,0.249,False,P23202
+AP00032,Sup35,Saccharomyces cerevisiae,P05453,False,684,1,7,0.01,False,P05453
+AP00031,RepA,Pseudomonas syringae,Q52546,False,209,1,9,0.043,False,Q52546
+AP00030,Myoglobin,Equus caballus,P68082,False,153,2,47,0.307,False,P68082
+AP00039,Chaplin H,Streptomyces coelicolor,Q9AD92,False,52,2,33,0.635,False,Q9AD92
+AP00038,Pmel17,Homo sapiens,P40967,False,637,1,9,0.014,False,P40967
+AP00024,Insulin Chain A,Homo sapiens,P01308,False,21,1,6,0.286,False,P01308
+AP00025,Beta-lactoglobulin,Bos taurus,P02754,False,162,4,38,0.235,False,P02754
+AP00026,Acylphosphatase-2,Homo sapiens,P14621,False,98,2,28,0.286,False,P14621
+AP00027,Amphoterin,Rattus norvegicus,P63159,False,214,1,16,0.075,False,P63159
+AP00020,Apolipoprotein C-II,Homo sapiens,P02655,False,79,1,11,0.139,False,P02655
+AP00021,ODAM,Homo sapiens,A1E959,False,264,1,46,0.174,False,A1E959
+AP00022,Cystatin C,Homo sapiens,P01034,False,120,3,25,0.208,False,P01034
+AP00023,Insulin Chain B,Homo sapiens,P01308,False,30,1,7,0.233,False,P01308
+AP00028,Cold shock protein CspB,Bacillus subtilis,P32081,False,67,1,67,1.0,False,P32081
+AP00029,Kerato-epithelin,Homo sapiens,Q15582,False,660,1,18,0.027,False,Q15582
+AP00068,Obestatin,Homo sapiens,Q9UBU3,False,23,1,23,1.0,False,Q9UBU3
+AP00069,Sauvagin,Phyllomedusa sauvagei,P01144,False,40,1,40,1.0,False,P01144
+AP00099,"Merozoite surface protein 2, MSP2",Plasmodium falciparum,J7GMN2,False,197,1,8,0.041,False,J7GMN2
+AP00098,"Hen egg white lysozyme, HEWL",Gallus gallus,P00698,False,129,1,9,0.07,False,P00698
+AP00091,Prostatic acid phosphatase,Homo sapiens,P15309,False,354,2,62,0.175,False,P15309
+AP00090,Myocilin,Homo sapiens,Q99972,False,472,4,66,0.14,False,Q99972
+AP00093,p53 tumorsuppressor,Homo sapiens,P04637,False,393,1,8,0.02,False,P04637
+AP00092,"Preprodermaseptin S9, DRS S9",Phyllomedusa sauvagei,Q1EN15,False,24,1,24,1.0,False,Q1EN15
+AP00095,"Transforming growth factor beta-induced protein, TGFBIp, A546T",Homo sapiens,Q15582,False,660,1,18,0.027,True,Q15582
+AP00094,Ovalbumin,Gallus gallus,P01012,False,385,3,40,0.104,False,P01012
+AP00097,Gamma-crystallin D,Homo sapiens,P07320,False,174,1,84,0.483,False,P07320
+AP00096,Alpha-crystallin A chain,Homo sapiens,P02489,False,173,1,15,0.087,False,P02489
+AP00011,Gelsolin,Homo sapiens,P06396,False,755,1,58,0.077,False,P06396
+AP00010,Beta-amyloid protein 42,Homo sapiens,P05067,False,42,1,32,0.762,False,P05067
+AP00013,"IAPP, Amylin",Homo sapiens,P10997,False,37,1,30,0.811,False,P10997
+AP00012,Tau,Homo sapiens,P10636,False,684,2,18,0.026,False,P10636
+AP00015,Alpha-synuclein,Homo sapiens,P37840,False,140,3,54,0.386,False,P37840
+AP00014,Lung Surfactant,Homo sapiens,P11686,False,35,1,26,0.743,False,P11686
+AP00017,Beta2-microglobulin,Homo sapiens,P61769,False,99,5,46,0.465,False,P61769
+AP00016,Lysozyme C,Homo sapiens,P61626,False,130,3,26,0.2,False,P61626
+AP00019,"Natriuretic peptides B, ProBNP",Homo sapiens,P16860,False,108,1,7,0.065,False,P16860
+AP00018,Medin,Homo sapiens,Q08431,False,50,1,19,0.38,False,Q08431
+AP00066,Glucagon-like peptide 2,Home sapiens,P01275,False,33,1,33,1.0,False,P01275
+AP00067,Gastric inhibitory polypeptide GIP,Homo sapiens,P09681,False,42,1,42,1.0,False,P09681
+AP00008,Major Prion Protein,Homo sapiens,P04156,False,231,4,106,0.459,False,P04156
+AP00009,Semenogelin I,Homo sapiens,P04279,False,413,1,142,0.344,False,P04279
+AP00006,Transthyretin,Homo sapiens,P02766,False,127,4,34,0.268,False,P02766
+AP00007,Lactoferrin,Homo sapiens,P02788,False,691,1,8,0.012,False,P02788
+AP00004,Alpha-S2-casein,Bos taurus,P02663,False,207,1,45,0.217,False,P02663
+AP00005,Serum Amyloid A,Homo sapiens,P0DJI8,False,104,1,12,0.115,False,P0DJI8
+AP00002,Calcitonin,Homo sapiens,P01258,False,32,2,12,0.375,False,P01258
+AP00003,Apolipoprotein A-I,Homo sapiens,P02647,False,243,1,14,0.058,False,P02647
+AP00001,﻿Prolactin,Homo sapiens,P01236,False,199,2,43,0.216,False,P01236
+AP00079,Protegrin-1 antimicrobial peptide,Sus scrofa,P32194,False,18,0,0,0.0,False,P32194
+AP00078,Uperine-3.5 antimicrobial peptide,Uperoleia mjobergii,P82042,False,17,1,17,1.0,False,P82042
+AP00073,Probable RNA-binding protein Orb2,Drosophila melanogaster,Q9VSR3,True,704,1,154,0.219,False,Q9VSR3
+AP00072,"Major cell-surface adhesin PAc, P1",Streptococcus mutans,P11657,False,40,1,40,1.0,False,P11657
+AP00071,Elicitor of hypersensitive response HpaG,Xanthomonas axonopodis,A0MVU0,False,133,1,23,0.173,False,A0MVU0
+AP00070,Urotensin-1,Catostomus commersonii,P01145,False,41,1,41,1.0,False,P01145
+AP00077,"TAR DNA-binding protein of 43 kDa, TDP-43",Homo sapiens,Q13148,False,414,1,26,0.063,False,Q13148
+AP00076,"Defensin-like protein 1 C-terminal peptide, C65A_C74A_C76A",Raphanus sativus,P69241,False,19,1,19,1.0,True,P69241
+AP00075,Agglutinin-like protein 3,Candida albicans,Q59L12,False,1117,1,7,0.006,False,Q59L12
+AP00074,Cell division topological specificity factor MinE,Escherichia coli K12,P0A734,False,88,1,10,0.114,False,P0A734
+AP00086,Fiber protein,Human adenovirus 2,P03275,False,582,1,42,0.072,False,P03275
+AP00087,Osmotically-inducible lipoprotein B,Escherichia coli K12,P0ADA7,False,49,1,17,0.347,False,P0ADA7
+AP00084,"Superoxide dismutase Cu-Zn, SOD1",Homo sapiens,P00441,False,153,2,14,0.092,False,P00441
+AP00085,Vitronectin,Homo sapiens,P04004,False,459,1,21,0.046,False,P04004
+AP00082,DNA-binding protein inhibitor ID-2,Homo sapiens,Q02363,False,134,1,22,0.164,False,Q02363
+AP00083,Pumilio,Drosophila melanogaster,P25822,True,1533,1,381,0.249,False,P25822
+AP00080,"Envelope small membrane protein, TK9",Human SARS coronavirus,P59637,False,76,1,9,0.118,False,P59637
+AP00081,"N-terminal part of atrial natriuretic peptide, ANP",Homo sapiens,P01160,False,126,1,7,0.056,False,P01160
+AP00088,Viral protease VP4,Avibirnavirus infectious bursal disease virus,P61825,False,243,1,6,0.025,False,P61825
+AP00089,"Biofilm-associated protein, Bap",Staphylococcus epidermidis,Q4ZHU1,False,2699,1,7,0.003,False,Q4ZHU1
+AP00107,ABri peptide,Homo sapiens,Q9Y287,False,34,1,34,1.0,True,Q9Y287
+AP00106,60 kDa SS-A/Ro ribonucleoprotein,Homo sapiens,P10155,False,538,1,6,0.011,False,P10155
+AP00105,4F2 cell-surface antigen heavy chain,Homo sapiens,P08195,False,630,1,6,0.01,False,P08195
+AP00104,Regulatory protein Cro peptide,Enterobacteria phage 434,P03036,False,17,1,17,1.0,True,P03036
+AP00103,Tubulin alpha-1A chain,Homo sapiens,Q71U36,False,451,2,25,0.055,False,Q71U36
+AP00102,"Acetylcholinesterase, AChE",Homo sapiens,P22303,False,583,1,14,0.024,False,P22303
+AP00101,Cystatin-B,Homo sapiens,P04080,False,98,4,41,0.418,False,P04080
+AP00100,Triosephosphate isomerase,Homo sapiens,P60174,False,286,1,8,0.028,False,P60174
+AP00060,Phenol-soluble modulin A1,Staphylococcus aureus,A8Z0V1,False,21,1,21,1.0,False,A8Z0V1
+AP00061,"Accessory gene regulator D amphipathic leader sequence, N-AgrD",Staphylococcus aureus,Q53643,False,24,1,24,1.0,False,Q53643
+AP00062,Corticoliberin,Homo sapiens,P06850,False,41,1,41,1.0,False,P06850
+AP00063,Urocortin,Rattus norvegicus,P55090,False,40,1,40,1.0,False,P55090
+AP00064,Urocortin-3,Homo sapiens,Q969E3,False,38,1,38,1.0,False,Q969E3
+AP00065,Glucagon-like peptide 1,Home sapiens,P01275,False,37,1,37,1.0,False,P01275
+AP00109,Cn-AMP2,Cocos nucifera,P86706,False,11,1,11,1.0,False,P86706
+AP00108,ADan peptide,Homo sapiens,Q9Y287,False,34,1,34,1.0,True,Q9Y287
+AP00124,"Human α-defensin 6, HD6",Homo sapiens,Q01524,False,32,1,32,1.0,False,Q01524
+AP00125,PB1-F2 C-terminal domain,Influenza A virus,Q0HD51,False,90,1,38,0.422,False,Q0HD51

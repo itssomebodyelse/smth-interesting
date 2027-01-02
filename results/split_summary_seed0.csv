@@ -1,0 +1,4 @@
+split,clusters,entries,prion_entries,residues,amyloid_residues,prion_residues
+train,72,76,9,24114,3377,1477
+val,17,17,3,5124,725,323
+test,16,17,2,5142,723,262

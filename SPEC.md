@@ -1,6 +1,6 @@
 # PrionScan project spec
 
-*As of 2026-12-30*
+30-12-2026
 
 ## Scope
 
@@ -80,3 +80,27 @@ This spec is written before any result is seen. The splits, seeds, metrics and s
 - Training from scratch on a few thousand labelled regions limits capacity; a pretrained protein language model would almost certainly score higher, and this is stated in the write-up.
 
 **Scope statement for the repository and write-up:** these models are a learning and research exercise. They are not validated for clinical, diagnostic or risk-assessment use, and no output should be read as a statement about any person's health.
+
+---
+
+## Amendment, 02-01-2027
+
+Made after inspecting the AmyPro data and before training anything or seeing any model result. The protocol above stands except where this section overrides it.
+
+**1. Entries without an annotated region are excluded.** Of 125 AmyPro entries, 110 carry at least one region. The other 15 are proteins with experimental amyloid evidence but no stated coordinates; three of them are prion entries. Labelling their residues 0 would assert that a known amyloid protein contains no amyloidogenic residue, so they are dropped from the residue table rather than used as negatives. They remain in `results/amypro_entries_summary.csv` for the record.
+
+**2. The amyloid-forming head keeps the original protocol.** Clusters at 40% identity, split 70/15/15 by cluster, drawn once with seed 0 and frozen to `data/processed/amypro_splits_seed0.csv`. The test set is evaluated once, at the end.
+
+**3. The prion-like head is evaluated by leave-one-cluster-out cross-validation.** AmyPro yields only 14 independent prion proteins that carry a region, so a 70/15/15 split would leave roughly two proteins in the test set and no usable confidence interval. Instead each of the 14 clusters is held out in turn. Within a fold, the remaining clusters are split 85/15 into training and validation, by the fold index, and early stopping uses validation AUPRC as before. There is no separate test set for this head, and no cluster is ever held out twice. Every per-fold value is listed in the write-up, not only the mean.
+
+**4. Seeds 0-4 are five weight initialisations on a fixed split.** The cluster assignment is drawn once and does not vary with the seed. The amyloid-forming head is trained five times on its frozen split; the prion-like head is trained five times within each of its 14 folds, which is 70 runs of a small network. Reported variance is variance from initialisation alone, and the write-up says so, since variance from the choice of split is not measured.
+
+**5. No predicted labels enter training.** Prion-like positives come only from AmyPro's annotated regions. PLAAC and similar tools produce predictions, not ground truth, and training on them would make any comparison against them circular.
+
+**6. PLAAC is added as a baseline for the prion-like head.** It is the standard tool for prion-like domain detection and, because item 5 keeps its predictions out of the training labels, the comparison is independent. The Q/N-content score and the composition-based logistic regression and random forest from the original protocol remain.
+
+**7. Clustering coverage is recorded.** The original protocol fixed 40% identity but not coverage. MMseqs2 runs with `-c 0.8 --cov-mode 0`; CD-HIT, if used instead, runs with the matching `-aS 0.8`. Any change to these values requires a further dated amendment.
+
+**8. Species imbalance is a stated limitation.** Ten of the 14 usable prion clusters are *Saccharomyces cerevisiae*. The prion-like head is therefore largely a detector of yeast prion domains, and no claim is made about how it generalises to other organisms.
+
+**9. Splits are balanced on residues and positive residues, not on entry count.** The original protocol fixed 70/15/15 by cluster without naming the unit. Balancing whole clusters by entry count produced a validation set with 28.1% positive residues against 8.8% in the test set, because annotated coverage ranges from 3% of a protein's length to 62% and protein lengths differ eightfold. AUPRC is prevalence-dependent, so those two numbers would not have been comparable, and the MCC threshold frozen on validation would have been calibrated for the wrong base rate. Clusters are therefore assigned so that both total residues and positive residues reach 70/15/15; the realised split is 14.00%, 14.15% and 14.06% positive. The choice of unit follows from the metric rather than from the result: `--balance entries|residues|positives` remains in the code for robustness checks, and selecting among them by which gives the better score would be tuning the split and is not permitted.
